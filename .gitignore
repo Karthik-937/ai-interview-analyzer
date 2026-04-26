@@ -1,0 +1,19 @@
+# Virtual environment
+venv/
+venv311/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Logs & outputs
+*.json
+*.log
+
+# Generated files
+*.png
+*.jpg
+*.pdf
+
+# OS files
+.DS_Store
